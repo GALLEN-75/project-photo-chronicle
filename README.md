@@ -81,4 +81,4 @@ npx skills add <owner>/project-photo-chronicle
 
 ## License
 
-MIT
+个人学习研究与**为自家项目内部总结免费**；项目总结报告代做、工程管理咨询等经营性用途须取得授权——见 [LICENSE](LICENSE) 与 [COMMERCIAL.md](COMMERCIAL.md)。（v1.0 及更早版本以 MIT 发布）
